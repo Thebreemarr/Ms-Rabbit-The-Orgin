@@ -3,67 +3,47 @@ setup = function() {
 };
 
 //Background Images
-var MsRabbitsHouse = loadImage("https://upload.wikimedia.org/wikipedia/en/9/9c/Spadena_Witch_House.jpg");
+var startImage = loadImage("Images/startImage.JPG");
 
-var MsRabbit1 = loadImage("https://thumbs.dreamstime.com/b/rabbit-wearing-human-clothes-stylish-woman-dressed-classic-dress-body-animal-head-ai-generated-301123879.jpg");
+var MsRabbit1 = loadImage("Images/image1.JPG");
 
 var MsRabbit2= loadImage("https://img.freepik.com/premium-photo/woman-bunny-costume-stands-front-pine-tree_783884-871.jpg")
 
-var flowerField= loadImage ("https://images.unsplash.com/photo-1503155402538-58aa259a5b3a?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D")
+var imagec= loadImage ("Images/imagec.JPG")
 
-var image1 =loadImage ("Images/imageK.JPG")
+var imaged =loadImage ("Images/imaged.JPG")
 
-var image2= loadImage("Images/image1.JPG")
+var imagef=loadImage ("Images/imagef.JPG")
 
-var image4= loadImage ("Images/image4.JPG")
+var imageg=loadImage ("Images/imageh.JPG")
 
-var image5= loadImage ("Images/image5.JPG")
+var imageh= loadImage ("Images/imageh.jpg")
 
-var key2= loadImage ("Images/image2.JPG")
+var imagei= loadImage ("Images/imagei.jpg")
 
-var key3= loadImage ("Images/image3.JPG")
+var image1= loadImage ("Images/image1.jpg")
 
-var imageE= loadImage ("Images/imageE.JPG")
+var image2 = loadImage ("Images/image2.jpg")
 
-var imageF= loadImage ("Images/imageF.JPG")
+var image3= loadImage ("Images/image3.jpg")
 
-var imageG= loadImage ("Images/imageG.JPG")
+var imagej= loadImage ("Images/imagej.jpg")
 
-var imageL= loadImage ("Images/imageL.JPG")
+var imagek = loadImage ("Images/imagek.jpg")
 
-var imageM= loadImage ("Images/imageM.JPG")
+var imagel= loadImage ("Images/imagel.jpg")
 
-var imageN= loadImage
-("Images/imageN.JPG")
+var imagem= loadImage ("Images/imagem.jpg")
 
-var imageY= loadImage ("Images/imageY.png")
+var image4= loadImage ("Images/image4.jpg")
 
-var imageU= loadImage ("Images/imageU.JPG")
+var image5= loadImage ("Images/image5.jpg")
 
-var imageQ= loadImage ("Images/imageQ.JPG")
-
-var imageX= loadImage ("Images/imageX.JPG")
-
-var imageD= loadImage("Images/imageD.JPG")
-
-var imageO= loadImage("Images/imageO.JPG")
-
-var imageR=loadImage ("Images/imageR.JPG")
-
-var image8= loadImage ("Images/image8.JPG")
-
-var image6= loadImage ("Images/imageO.JPG")
-
-var image7= loadImage ("Images/image7.JPG")
-
-var imageT= loadImage ("Images/imageT.JPG")
-
-var textColor= color (random(200,250))
-
+var imagen = loadImage ("Images/imagen.jpg")
 
 //Variable Declarations
-var sceneImage = MsRabbitsHouse;
-var sceneText = "Would you like to play Ms Rabbit?   a)Yes    b)No"
+var sceneImage = startImage;
+var sceneText = ""
 
 draw = function(){
     
@@ -73,145 +53,107 @@ draw = function(){
    if(keyPressed){
      if(key == 'a'){
        sceneImage = MsRabbit1;   
-       sceneText = "You dont have a choice...  [Press c to continue]";
+    
+     } 
+     if(key == 'b'){
+       sceneImage = MsRabbit1;   
+    
      } 
     
-    if(key == 'b'){
-       sceneImage = MsRabbit1;   
-       sceneText = "You dont have a choice...  [Press c to continue]";
-     } 
      
      if(key == 'c'){
-      sceneImage = MsRabbit2;
-      sceneText = "RULES: dont go into the shed, do not touch her jewelry, and never \n ask about Mr. Rabbit... [Press p to proceed]";
+      sceneImage = imagec;
+    
     } 
-     if(key == 'p'){
-      sceneImage = flowerField;
-      sceneText = "You are walking through a valley of flowers, You start to feel light \n headed. Slowly your eyes close... [Press k to keep going]";
+     if(key == 'd'){
+      sceneImage = imaged;
+
     } 
-         if(key == 'k'){
-      sceneImage = image1;
-      sceneText= "no";
+      if(key == 'f'){
+      sceneImage = imagef;
+
     } 
-     if(key=='1'){
-     sceneImage= image2
-     sceneText="no";
-     }
-     
-     if(key=='2'){
-     sceneImage=key2
-     sceneText="no";
-     }
-     
-     if(key=='3'){
-     sceneImage=key3
-     sceneText="no";
-     }
-     if (key=='4'){
-     sceneImage= image4
-     sceneText="no";
-     }
-  
-     if(key=='5'){
-     sceneImage= image5
-     sceneText="no";
-     }
-     
-     if(key=='e'){
-     sceneImage= imageE
-     sceneText="no";
-     }
-   
-     if(key=='s'){
-     sceneImage=image1
-     sceneText="no";
-     }
-     
-     if(key=='f'){
-     sceneImage= imageF
-     sceneText="no";
-     }
-     
-     if(key=='l'){
-     sceneImage= imageL
-     sceneText="no"
-     }
-     
-     if(key=='m'){
-     sceneImage= imageM
-     sceneText="no"
-     }
-     
-     if(key=='n'){
-     sceneImage= imageN
-     sceneText="no"
-     }
-     
-     if(key=='g'){
-     sceneImage= imageG
-     sceneText="no";
-     }
-    if(key=='y'){
-    sceneImage= imageY
-    sceneText="no";
-    }
-    if(key=='u'){
-    sceneImage= imageU
-    sceneText="no";
-    }
-    if(key=='q'){
-    sceneImage= imageQ
-    sceneText="no";
-    }
-    if(key=='x'){
-    sceneImage= imageX
-    sceneText="no";
-    }
-    if(key=='d'){
-    sceneImage=imageD
-    sceneText="no";
-    }
-    if(key=='o'){
-    sceneImage=imageO
-    sceneText="no";
-    }
-    if(key=='r'){
-    sceneImage=imageR
-    sceneText="no";
-    }
-    if(key=='8'){
-    sceneImage=image8
-    sceneText="no";
-    }
-     if(key=='6'){
-    sceneImage=image6
-    sceneText="no";
-    }
-    if(key=='7'){
-    sceneImage=image7
-    sceneText="no";
-    }
-    if(key=='t'){
-    sceneImage=imageT
-    sceneText="no";
-    }
+  if(key == 'g'){
+      sceneImage = imageg;
+
+    } 
+if(key=='h'){
+  sceneImage= imageh;
+}
+
+if(key=='i'){
+sceneImage= imagei;
+}
+
+if(key=='1'){
+sceneImage= image1;
+}
+
+if(key=='2'){
+sceneImage= image2;
+}
+
+if(key=='3'){
+sceneImage= image3;
+}
+
+if (key=='j'){
+  sceneImage= imagej;
+}
+
+if (key=='k'){
+  sceneImage= imagek;
+}
+
+if (key=='l'){
+  sceneImage= imagel;
+}
+
+if (key=='m'){
+  sceneImage= imagem;
+}
+if (key=='4'){
+  sceneImage= image4;
+}
+if (key=='5'){
+  sceneImage= image5;
+}
+
+if (key=='n'){
+  sceneImage= imagen;
+}
+
+ 
+
+
+
    }
+  
 }; 
+mouseClicked = function() {
+
+    // Check if imagen is currently being displayed
+    if (sceneImage === imagen) {
+
+        // Since your image fills the entire canvas (0,0,850,600)
+        if (mouseX >= 0 && mouseX <= 850 &&
+            mouseY >= 0 && mouseY <= 600) {
+
+            window.open("https://laguardia-webdev-2024.github.io/Ms.Rabbit-9-p-unit-9-project-Thebreemarr/", "_blank");
+        }
+    }
+};
 
 var drawScene = function(){ 
     image(sceneImage, 0, 0,850,600);
-    if(sceneText!="no"){
-     fill(0,0,0);
-    rect(0, 520, 600, 100);
-      
-    fill(textColor);
-    textSize(20);
    
-   text(sceneText, 10, 550);
-    
-    }
    
+   
+
+
 };
+
+
 
 
 
